@@ -11,5 +11,6 @@
 | [Serper Search](serper-search.md) | Serper Google 搜索 |
 | [Tavily](tavily.md) | Tavily 搜索与内容提取（支持 OAuth Hosted MCP） |
 | [Playwright](playwright.md) | 浏览器自动化、页面交互验证与 UI 回归检查 |
+| [Agent QA](agent-qa.md) | 使用自然语言编写和运行 Web、移动端应用测试，并通过 MCP 读取结果与排查失败 |
 | [Sequential Thinking](sequential-thinking.md) | 分步、可回溯的结构化思考流程 |
 | [Serena](serena.md) | 语义检索、符号定位、项目记忆 |
